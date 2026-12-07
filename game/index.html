@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mara and the Lighthouse — a point and click game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="scene" width="1280" height="360"></canvas>
+  <div id="dialogue"><span id="speaker">MARA</span><span id="line">The sun is setting. The lamp must be lit before dark, or the ships won't find the shore.</span></div>
+  <div id="inventory">
+    <div class="inv-label">PACK</div>
+    <div class="slot" id="slot-key" title="Brass Key"><span class="slot-empty">?</span></div>
+    <div class="slot" id="slot-lamp" title="Oil Lamp"><span class="slot-empty">?</span></div>
+    <div id="objective">Goal: light the lighthouse lamp.</div>
+  </div>
+  <div id="hover-label" hidden></div>
+  <div id="win" hidden>
+    <div id="win-card">
+      <div id="win-title">THE LIGHT IS LIT!</div>
+      <div id="win-text">The ships are safe tonight.</div>
+      <div id="win-sub"></div>
+      <button id="again" type="button">Play again</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
